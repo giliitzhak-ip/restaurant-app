@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="ערכת הרחבה">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6fb"/><stop offset="1" stop-color="#e6edf7"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<rect x="70" y="110" width="260" height="190" rx="18" fill="#ffffff" stroke="#0b2545" stroke-width="6"/><rect x="70" y="110" width="260" height="40" rx="18" fill="#0b2545"/><text x="200" y="137" font-family="Arial" font-size="18" fill="#fff" text-anchor="middle">ערכת הרחבה</text><path d="M120 250 a40 40 0 0 0 80 0z" fill="#0b2545"/><circle cx="160" cy="262" r="12" fill="#14b8a6"/><path d="M230 270 C 230 190, 300 260, 300 180" fill="none" stroke="#14b8a6" stroke-width="8"/>
+<rect x="12" y="354" width="150" height="32" rx="16" fill="#0b2545" opacity=".85"/>
+<text x="87" y="376" font-family="Arial" font-size="15" fill="#fff" text-anchor="middle">תמונת הדגמה</text>
+</svg>

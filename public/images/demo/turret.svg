@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="מצלמת טורט">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6fb"/><stop offset="1" stop-color="#e6edf7"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<rect x="120" y="250" width="160" height="26" rx="10" fill="#0b2545"/><circle cx="200" cy="190" r="80" fill="#ffffff" stroke="#0b2545" stroke-width="6"/><circle cx="200" cy="190" r="40" fill="#1e293b" stroke="#14b8a6" stroke-width="7"/><circle cx="188" cy="178" r="9" fill="#ffffff" opacity=".7"/>
+<rect x="12" y="354" width="150" height="32" rx="16" fill="#0b2545" opacity=".85"/>
+<text x="87" y="376" font-family="Arial" font-size="15" fill="#fff" text-anchor="middle">תמונת הדגמה</text>
+</svg>

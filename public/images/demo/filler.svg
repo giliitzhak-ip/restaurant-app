@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="רשת פלדה">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6fb"/><stop offset="1" stop-color="#e6edf7"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<g fill="none" stroke="#94a3b8" stroke-width="5"><ellipse cx="200" cy="210" rx="50" ry="40" transform="rotate(0 200 210)"/><ellipse cx="200" cy="210" rx="62" ry="48" transform="rotate(17 200 210)"/><ellipse cx="200" cy="210" rx="74" ry="56" transform="rotate(34 200 210)"/><ellipse cx="200" cy="210" rx="86" ry="64" transform="rotate(51 200 210)"/><ellipse cx="200" cy="210" rx="98" ry="72" transform="rotate(68 200 210)"/><ellipse cx="200" cy="210" rx="110" ry="80" transform="rotate(85 200 210)"/><ellipse cx="200" cy="210" rx="122" ry="88" transform="rotate(102 200 210)"/><ellipse cx="200" cy="210" rx="134" ry="96" transform="rotate(119 200 210)"/></g><circle cx="200" cy="210" r="18" fill="#0b2545"/>
+<rect x="12" y="354" width="150" height="32" rx="16" fill="#0b2545" opacity=".85"/>
+<text x="87" y="376" font-family="Arial" font-size="15" fill="#fff" text-anchor="middle">תמונת הדגמה</text>
+</svg>

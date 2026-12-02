@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="מצלמת כיפה">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6fb"/><stop offset="1" stop-color="#e6edf7"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<ellipse cx="200" cy="250" rx="120" ry="26" fill="#94a3b8" opacity=".35"/><rect x="90" y="150" width="220" height="40" rx="12" fill="#ffffff" stroke="#0b2545" stroke-width="6"/><path d="M110 190 a90 90 0 0 0 180 0z" fill="#0b2545"/><circle cx="200" cy="215" r="28" fill="#1e293b" stroke="#14b8a6" stroke-width="6"/><circle cx="192" cy="207" r="7" fill="#ffffff" opacity=".7"/>
+<rect x="12" y="354" width="150" height="32" rx="16" fill="#0b2545" opacity=".85"/>
+<text x="87" y="376" font-family="Arial" font-size="15" fill="#fff" text-anchor="middle">תמונת הדגמה</text>
+</svg>

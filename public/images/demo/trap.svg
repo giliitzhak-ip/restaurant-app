@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="מלכודת מכנית">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6fb"/><stop offset="1" stop-color="#e6edf7"/></linearGradient></defs>
+<rect width="400" height="400" fill="url(#g)"/>
+<rect x="100" y="210" width="200" height="60" rx="12" fill="#0b2545"/><path d="M120 210 L 200 130 L 280 210" fill="none" stroke="#14b8a6" stroke-width="10" stroke-linejoin="round"/><circle cx="200" cy="240" r="10" fill="#ffffff"/>
+<rect x="12" y="354" width="150" height="32" rx="16" fill="#0b2545" opacity=".85"/>
+<text x="87" y="376" font-family="Arial" font-size="15" fill="#fff" text-anchor="middle">תמונת הדגמה</text>
+</svg>
