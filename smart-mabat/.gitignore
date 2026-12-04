@@ -1,0 +1,6 @@
+data/*.db*
+data/.secret
+data/.admin-password
+test/shots/
+node_modules/
+public/uploads/

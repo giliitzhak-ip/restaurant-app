@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>ניהול | מבט חכם</title>
+<link rel="icon" href="/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/admin.css">
+</head>
+<body class="admin">
+<header class="a-head no-print">
+  <div class="wrap a-head-row">
+    <img src="/img/logo.svg" alt="מבט חכם" width="150" height="38">
+    <span class="a-title">ממשק ניהול</span>
+    <nav class="a-tabs" id="tabs" hidden>
+      <button data-tab="orders" class="on">הזמנות</button>
+      <button data-tab="products">קטלוג ומלאי</button>
+      <button data-tab="import">ייבוא CSV</button>
+      <button data-tab="settings">הגדרות</button>
+    </nav>
+    <a href="/" class="a-store" target="_blank" rel="noopener">לחנות ↗</a>
+    <button class="btn btn-sm btn-ghost" id="logout" hidden>יציאה</button>
+  </div>
+</header>
+<main class="wrap a-main" id="am"></main>
+<div class="modal-backdrop" id="amodal" hidden></div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+<script src="/admin.js"></script>
+</body>
+</html>
