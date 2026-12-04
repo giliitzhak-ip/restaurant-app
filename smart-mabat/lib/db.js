@@ -3,7 +3,12 @@
  * שכבת נתונים — node:sqlite (מובנה ב-Node 22, ללא תלויות).
  * כל המחירים נשמרים באגורות (מספר שלם) כדי למנוע שגיאות עיגול.
  */
-const { DatabaseSync } = require('node:sqlite');
+let DatabaseSync;
+try { ({ DatabaseSync } = require('node:sqlite')); }
+catch {
+  console.error(`\n❌ גרסת Node.js במחשב (${process.version}) ישנה מדי.\n   יש להתקין גרסת LTS עדכנית (22.13 ומעלה) מ-https://nodejs.org ולהפעיל שוב.\n`);
+  process.exit(1);
+}
 const path = require('node:path');
 const fs = require('node:fs');
 

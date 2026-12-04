@@ -9,6 +9,6 @@
     "reset-demo": "node --no-warnings=ExperimentalWarning lib/seed.js --force",
     "test": "node --no-warnings=ExperimentalWarning test/e2e.js"
   },
-  "engines": { "node": ">=22.5.0" },
+  "engines": { "node": ">=22.13.0" },
   "dependencies": {}
 }
